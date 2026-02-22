@@ -6,67 +6,66 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>About Us – MMA Technologies</title>
     <meta name="description"
-        content="MMA Technologies bridges the gap between learning and real-world industry needs." />
+        content="MMA Technologies bridges the gap between technology services and real-world education." />
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 </head>
 
-<body class="bg-white text-gray-800 overflow-x-hidden">
+<body class="bg-white text-slate-800">
 
     <!-- NAVBAR -->
-    <nav id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 py-4 px-6 lg:px-12">
+    <nav id="navbar" class="fixed top-0 inset-x-0 z-50 py-5 px-6 lg:px-14">
         <div class="max-w-7xl mx-auto flex items-center justify-between">
-            <a href="index.html" class="flex items-center gap-2">
-                <div class="w-9 h-9 rounded-xl gradient-bg flex items-center justify-center shadow-lg">
-                    <span class="text-white font-black text-lg">M</span>
+            <a href="index.html" class="flex items-center gap-2.5">
+                <div class="w-8 h-8 rounded-lg g-bg flex items-center justify-center shadow-sm">
+                    <span class="text-white font-bold text-base leading-none">M</span>
                 </div>
-                <span class="font-bold text-gray-900 text-xl">MMA<span class="gradient-text"> Tech</span></span>
+                <span class="font-bold text-slate-900 text-lg tracking-tight">MMA <span
+                        class="g-text">Technologies</span></span>
             </a>
-            <div class="hidden md:flex items-center gap-8">
+            <div class="hidden md:flex items-center gap-7">
                 <a href="index.html"
-                    class="nav-link text-sm font-medium text-gray-600 hover:text-sky-500 transition-colors">Home</a>
-                <a href="about.html" class="nav-link nav-link-active text-sm font-medium">About Us</a>
+                    class="nav-link text-sm font-medium text-slate-600 hover:text-sky-500 transition-colors">Home</a>
+                <a href="about.html" class="nav-link nav-active text-sm font-medium">About</a>
                 <a href="programs.html"
-                    class="nav-link text-sm font-medium text-gray-600 hover:text-sky-500 transition-colors">Programs</a>
+                    class="nav-link text-sm font-medium text-slate-600 hover:text-sky-500 transition-colors">Programs</a>
                 <a href="contact.html"
-                    class="nav-link text-sm font-medium text-gray-600 hover:text-sky-500 transition-colors">Contact</a>
-                <a href="contact.html"
-                    class="btn-primary text-white text-sm font-semibold px-5 py-2.5 rounded-xl shadow-md"><span>Get
-                        Started</span></a>
+                    class="nav-link text-sm font-medium text-slate-600 hover:text-sky-500 transition-colors">Contact</a>
             </div>
-            <button id="menu-btn" class="md:hidden p-2 rounded-lg hover:bg-gray-100 transition-colors">
-                <i class="fa-solid fa-bars text-gray-700 text-lg"></i>
-            </button>
+            <a href="contact.html" class="hidden md:inline-flex btn-primary text-sm">
+                <i class="fa-solid fa-paper-plane text-xs"></i> Get Started
+            </a>
+            <button id="menu-btn" class="md:hidden p-2.5 rounded-lg hover:bg-slate-100 text-slate-700"><i
+                    class="fa-solid fa-bars"></i></button>
         </div>
-        <div id="mobile-menu" class="hidden md:hidden mt-3 bg-white rounded-2xl shadow-xl border border-gray-100 p-4">
-            <div class="flex flex-col gap-1">
-                <a href="index.html"
-                    class="nav-link px-4 py-3 rounded-xl text-sm font-medium text-gray-600 hover:bg-gray-50">Home</a>
-                <a href="about.html" class="nav-link nav-link-active px-4 py-3 rounded-xl text-sm font-medium">About
-                    Us</a>
-                <a href="programs.html"
-                    class="nav-link px-4 py-3 rounded-xl text-sm font-medium text-gray-600 hover:bg-gray-50">Programs</a>
-                <a href="contact.html"
-                    class="nav-link px-4 py-3 rounded-xl text-sm font-medium text-gray-600 hover:bg-gray-50">Contact</a>
-                <a href="contact.html"
-                    class="btn-primary text-white text-sm font-semibold px-4 py-3 rounded-xl text-center mt-2"><span>Get
-                        Started</span></a>
-            </div>
+        <div id="mobile-menu"
+            class="hidden md:hidden bg-white border border-slate-100 rounded-2xl shadow-lg mt-3 p-4 space-y-1">
+            <a href="index.html"
+                class="nav-link block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50">Home</a>
+            <a href="about.html" class="nav-link nav-active block px-4 py-2.5 rounded-xl text-sm font-medium">About</a>
+            <a href="programs.html"
+                class="nav-link block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50">Programs</a>
+            <a href="contact.html"
+                class="nav-link block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50">Contact</a>
         </div>
     </nav>
 
     <!-- PAGE HERO -->
-    <section class="hero-bg grid-pattern pt-36 pb-20">
+    <section class="hero-section hero-dots pt-36 pb-20 relative overflow-hidden">
+        <div
+            class="pointer-events-none absolute -top-24 -right-32 w-[400px] h-[400px] rounded-full bg-sky-200/20 blur-[100px]">
+        </div>
+        <div
+            class="pointer-events-none absolute bottom-0 -left-20 w-[360px] h-[360px] rounded-full bg-green-200/20 blur-[100px]">
+        </div>
         <div class="max-w-4xl mx-auto px-6 text-center">
-            <div
-                class="tech-badge inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium text-sky-700 mb-5">
-                <i class="fa-solid fa-building text-emerald-500"></i> Our Story
-            </div>
-            <h1 class="text-5xl lg:text-6xl font-black text-gray-900 mb-5">Who <span class="gradient-text">We Are</span>
+            <span class="section-label mb-5 mx-auto w-fit">Our Story</span>
+            <h1 class="text-5xl lg:text-6xl font-extrabold text-slate-900 mt-4 mb-5">
+                Who <span class="g-text">We Are</span>
             </h1>
-            <p class="text-lg text-gray-500 max-w-2xl mx-auto leading-relaxed">
-                MMA Technologies is more than just an IT company. We combine technology services with skill-focused
+            <p class="text-slate-500 text-lg max-w-2xl mx-auto leading-relaxed">
+                MMA Technologies is more than just an IT company — we combine technology services with skill-focused
                 education to help businesses grow and students build successful careers.
             </p>
         </div>
@@ -74,78 +73,77 @@
 
     <!-- MISSION -->
     <section class="py-24 bg-white">
-        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+        <div class="max-w-7xl mx-auto px-6 lg:px-14">
             <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+                <!-- Visual panel -->
                 <div class="reveal">
-                    <div class="w-full rounded-3xl gradient-bg p-1 shadow-2xl">
-                        <div class="bg-white rounded-[22px] p-8">
-                            <div class="grid grid-cols-2 gap-4">
-                                <div class="stat-card rounded-2xl p-5 text-center">
-                                    <i class="fa-solid fa-laptop-code text-3xl gradient-text mb-3"></i>
-                                    <div class="font-bold text-gray-800 text-sm">IT Solutions</div>
-                                    <div class="text-xs text-gray-500 mt-1">Web, Mobile & Software</div>
-                                </div>
-                                <div class="stat-card rounded-2xl p-5 text-center">
-                                    <i class="fa-solid fa-graduation-cap text-3xl gradient-text mb-3"></i>
-                                    <div class="font-bold text-gray-800 text-sm">Training</div>
-                                    <div class="text-xs text-gray-500 mt-1">Industry Focused</div>
-                                </div>
-                                <div class="stat-card rounded-2xl p-5 text-center">
-                                    <i class="fa-solid fa-brain text-3xl gradient-text mb-3"></i>
-                                    <div class="font-bold text-gray-800 text-sm">AI & Data</div>
-                                    <div class="text-xs text-gray-500 mt-1">Modern Curriculum</div>
-                                </div>
-                                <div class="stat-card rounded-2xl p-5 text-center">
-                                    <i class="fa-solid fa-chart-pie text-3xl gradient-text mb-3"></i>
-                                    <div class="font-bold text-gray-800 text-sm">Business</div>
-                                    <div class="text-xs text-gray-500 mt-1">Analytics & Marketing</div>
-                                </div>
+                    <div class="g-border rounded-3xl p-1">
+                        <div class="bg-white rounded-[22px] p-7 grid grid-cols-2 gap-4">
+                            <div class="g-bg-subtle border border-sky-100 rounded-2xl p-5 text-center">
+                                <i class="fa-solid fa-laptop-code text-3xl g-text mb-2"></i>
+                                <p class="font-semibold text-slate-800 text-sm">IT Solutions</p>
+                                <p class="text-xs text-slate-400 mt-1">Web · Mobile · Software</p>
+                            </div>
+                            <div class="g-bg-subtle border border-sky-100 rounded-2xl p-5 text-center">
+                                <i class="fa-solid fa-graduation-cap text-3xl g-text mb-2"></i>
+                                <p class="font-semibold text-slate-800 text-sm">Training</p>
+                                <p class="text-xs text-slate-400 mt-1">Industry Focused</p>
+                            </div>
+                            <div class="g-bg-subtle border border-sky-100 rounded-2xl p-5 text-center">
+                                <i class="fa-solid fa-brain text-3xl g-text mb-2"></i>
+                                <p class="font-semibold text-slate-800 text-sm">AI &amp; Data</p>
+                                <p class="text-xs text-slate-400 mt-1">Modern Curriculum</p>
+                            </div>
+                            <div class="g-bg-subtle border border-sky-100 rounded-2xl p-5 text-center">
+                                <i class="fa-solid fa-chart-pie text-3xl g-text mb-2"></i>
+                                <p class="font-semibold text-slate-800 text-sm">Business</p>
+                                <p class="text-xs text-slate-400 mt-1">Analytics &amp; Marketing</p>
                             </div>
                         </div>
                     </div>
                 </div>
 
+                <!-- Content -->
                 <div class="reveal">
-                    <span class="cat-badge">Our Mission</span>
-                    <h2 class="text-4xl font-black text-gray-900 mt-4 mb-5">Bridging the Gap Between <span
-                            class="gradient-text">Learning & Industry</span></h2>
-                    <p class="text-gray-500 leading-relaxed mb-5">
-                        MMA Technologies combines technology services with skill-focused education to help businesses
-                        grow and students build successful careers.
+                    <span class="section-label mb-4">Our Mission</span>
+                    <h2 class="text-4xl font-extrabold text-slate-900 mt-4 mb-5">
+                        Bridging <span class="g-text">Learning &amp; Industry</span>
+                    </h2>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-4">
+                        MMA Technologies is more than just an IT company. We combine technology services with
+                        skill-focused education to help businesses grow and students build successful careers.
                     </p>
-                    <p class="text-gray-500 leading-relaxed mb-8">
+                    <p class="text-slate-500 text-sm leading-relaxed mb-8">
                         Our mission is to bridge the gap between learning and real-world industry needs through
                         practical training and innovative digital solutions.
                     </p>
                     <div class="space-y-4">
-                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-gray-50">
-                            <div class="w-10 h-10 rounded-xl gradient-bg flex items-center justify-center shrink-0">
-                                <i class="fa-solid fa-lightbulb text-white text-sm"></i>
-                            </div>
+                        <div class="flex items-start gap-4 p-4 rounded-xl bg-slate-50">
+                            <span class="w-8 h-8 rounded-xl g-bg flex items-center justify-center shrink-0"><i
+                                    class="fa-solid fa-lightbulb text-white text-xs"></i></span>
                             <div>
-                                <h4 class="font-semibold text-gray-800 mb-1">Innovation-Driven</h4>
-                                <p class="text-sm text-gray-500">We stay ahead of tech trends to deliver cutting-edge
+                                <p class="text-sm font-semibold text-slate-800">Innovation-Driven</p>
+                                <p class="text-xs text-slate-500 mt-0.5">Staying ahead of trends to deliver cutting-edge
                                     solutions and curriculum.</p>
                             </div>
                         </div>
-                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-gray-50">
-                            <div class="w-10 h-10 rounded-xl gradient-bg flex items-center justify-center shrink-0">
-                                <i class="fa-solid fa-users text-white text-sm"></i>
-                            </div>
+                        <div class="flex items-start gap-4 p-4 rounded-xl bg-slate-50">
+                            <span class="w-8 h-8 rounded-xl g-bg flex items-center justify-center shrink-0"><i
+                                    class="fa-solid fa-users text-white text-xs"></i></span>
                             <div>
-                                <h4 class="font-semibold text-gray-800 mb-1">Community Focused</h4>
-                                <p class="text-sm text-gray-500">We invest in people — students, professionals, and
+                                <p class="text-sm font-semibold text-slate-800">Community Focused</p>
+                                <p class="text-xs text-slate-500 mt-0.5">Investing in students, professionals, and
                                     business owners alike.</p>
                             </div>
                         </div>
-                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-gray-50">
-                            <div class="w-10 h-10 rounded-xl gradient-bg flex items-center justify-center shrink-0">
-                                <i class="fa-solid fa-shield-halved text-white text-sm"></i>
-                            </div>
+                        <div class="flex items-start gap-4 p-4 rounded-xl bg-slate-50">
+                            <span class="w-8 h-8 rounded-xl g-bg flex items-center justify-center shrink-0"><i
+                                    class="fa-solid fa-shield-halved text-white text-xs"></i></span>
                             <div>
-                                <h4 class="font-semibold text-gray-800 mb-1">Quality Without Compromise</h4>
-                                <p class="text-sm text-gray-500">Every project and course reflects our commitment to
-                                    excellence and results.</p>
+                                <p class="text-sm font-semibold text-slate-800">Quality Without Compromise</p>
+                                <p class="text-xs text-slate-500 mt-0.5">Every project and course reflects our
+                                    commitment to excellence.</p>
                             </div>
                         </div>
                     </div>
@@ -155,62 +153,48 @@
     </section>
 
     <!-- VALUES -->
-    <section class="py-24 gradient-bg-soft">
-        <div class="max-w-7xl mx-auto px-6 lg:px-12">
-            <div class="text-center mb-16 reveal">
-                <span class="cat-badge">Our Values</span>
-                <h2 class="text-4xl font-black text-gray-900 mt-4 mb-4">What Drives <span
-                        class="gradient-text">Everything We Do</span></h2>
-                <div class="section-divider mx-auto mt-5"></div>
+    <section class="py-24 g-bg-subtle">
+        <div class="max-w-7xl mx-auto px-6 lg:px-14">
+            <div class="text-center mb-14 reveal">
+                <span class="section-label mb-4 mx-auto w-fit">Our Values</span>
+                <h2 class="text-4xl font-extrabold text-slate-900 mt-4">What Drives <span class="g-text">Everything We
+                        Do</span></h2>
+                <span class="divider-bar mt-5 mx-auto"></span>
             </div>
-            <div class="grid md:grid-cols-3 gap-8 card-group">
-                <div class="reveal-card bg-white text-center p-8 rounded-3xl border border-gray-100 card-hover"
-                    style="opacity:0;transform:translateY(20px);transition:all 0.5s ease">
-                    <div class="relative inline-block mb-6 pulse-ring">
-                        <div class="w-16 h-16 rounded-full gradient-bg flex items-center justify-center">
-                            <i class="fa-solid fa-rocket text-white text-2xl"></i>
-                        </div>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Innovation</h3>
-                    <p class="text-gray-500 text-sm leading-relaxed">We constantly evolve our approach to stay at the
+            <div class="grid md:grid-cols-3 gap-7">
+                <div class="value-card bg-white rounded-2xl p-8 shadow-sm reveal reveal-delay-1">
+                    <div class="icon-wrap mb-5"><i class="fa-solid fa-rocket text-sky-500 text-xl"></i></div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Innovation</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">We constantly evolve our approach to stay at the
                         cutting edge of technology and education.</p>
                 </div>
-                <div class="reveal-card bg-white text-center p-8 rounded-3xl border border-gray-100 card-hover"
-                    style="opacity:0;transform:translateY(20px);transition:all 0.5s ease">
-                    <div class="relative inline-block mb-6 pulse-ring">
-                        <div class="w-16 h-16 rounded-full gradient-bg flex items-center justify-center">
-                            <i class="fa-solid fa-heart text-white text-2xl"></i>
-                        </div>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Impact</h3>
-                    <p class="text-gray-500 text-sm leading-relaxed">Every project and student shaped reflects our
-                        commitment to creating real, lasting impact.</p>
+                <div class="value-card bg-white rounded-2xl p-8 shadow-sm reveal reveal-delay-2">
+                    <div class="icon-wrap mb-5"><i class="fa-solid fa-heart text-green-500 text-xl"></i></div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Impact</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Every project and every student shaped reflects
+                        our commitment to creating real, lasting impact.</p>
                 </div>
-                <div class="reveal-card bg-white text-center p-8 rounded-3xl border border-gray-100 card-hover"
-                    style="opacity:0;transform:translateY(20px);transition:all 0.5s ease">
-                    <div class="relative inline-block mb-6 pulse-ring">
-                        <div class="w-16 h-16 rounded-full gradient-bg flex items-center justify-center">
-                            <i class="fa-solid fa-trophy text-white text-2xl"></i>
-                        </div>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Excellence</h3>
-                    <p class="text-gray-500 text-sm leading-relaxed">We hold ourselves to the highest standard in code
-                        quality, course content, and customer service.</p>
+                <div class="value-card bg-white rounded-2xl p-8 shadow-sm reveal reveal-delay-3">
+                    <div class="icon-wrap mb-5"><i class="fa-solid fa-trophy text-sky-500 text-xl"></i></div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Excellence</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Highest standards in code quality, course content,
+                        and customer service — no exceptions.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- CTA -->
-    <section class="py-20">
-        <div class="max-w-5xl mx-auto px-6 lg:px-12">
-            <div class="gradient-bg rounded-3xl p-10 text-center relative overflow-hidden reveal">
-                <div class="absolute inset-0 opacity-20"
-                    style="background:radial-gradient(ellipse at 70% 50%,white 0%,transparent 60%)"></div>
-                <h2 class="text-3xl font-black text-white mb-4 relative">Ready to Work Together?</h2>
-                <p class="text-white/80 mb-8 max-w-md mx-auto relative">Let's build something great, together.</p>
+    <section class="py-20 px-6 lg:px-14">
+        <div class="max-w-5xl mx-auto reveal">
+            <div class="g-bg rounded-3xl px-10 py-16 text-center relative overflow-hidden">
+                <div class="absolute inset-0 pointer-events-none"
+                    style="background:radial-gradient(ellipse 60% 80% at 80% 50%,rgba(255,255,255,.15),transparent)">
+                </div>
+                <h2 class="text-3xl font-extrabold text-white mb-4">Ready to Work Together?</h2>
+                <p class="text-white/80 mb-8 max-w-md mx-auto text-sm">Let's build something great — together.</p>
                 <a href="contact.html"
-                    class="bg-white text-gray-900 font-bold px-8 py-3.5 rounded-xl shadow-lg hover:shadow-xl transition-all hover:-translate-y-0.5 inline-flex items-center gap-2 relative">
+                    class="bg-white text-slate-900 font-bold px-7 py-3 rounded-xl text-sm shadow-lg hover:-translate-y-1 transition-transform inline-flex items-center gap-2">
                     <i class="fa-solid fa-paper-plane text-sky-500"></i> Get in Touch
                 </a>
             </div>
@@ -218,32 +202,32 @@
     </section>
 
     <!-- FOOTER -->
-    <footer class="bg-gray-900 text-gray-400 pt-16 pb-8">
-        <div class="footer-line"></div>
-        <div class="max-w-7xl mx-auto px-6 lg:px-12 pt-12">
+    <footer class="bg-slate-900 text-slate-400 pt-16 pb-8">
+        <div class="footer-top-bar"></div>
+        <div class="max-w-7xl mx-auto px-6 lg:px-14 pt-12">
             <div class="grid md:grid-cols-4 gap-10 mb-12">
                 <div class="md:col-span-2">
                     <a href="index.html" class="flex items-center gap-2 mb-4">
-                        <div class="w-9 h-9 rounded-xl gradient-bg flex items-center justify-center"><span
-                                class="text-white font-black text-lg">M</span></div>
-                        <span class="font-bold text-white text-xl">MMA<span class="gradient-text"> Tech</span></span>
+                        <div class="w-8 h-8 rounded-lg g-bg flex items-center justify-center"><span
+                                class="text-white font-bold">M</span></div>
+                        <span class="font-bold text-white text-lg">MMA <span class="g-text">Technologies</span></span>
                     </a>
                     <p class="text-sm leading-relaxed max-w-xs">Bridging the gap between learning and real-world
-                        industry needs through practical training and innovative digital solutions.</p>
-                    <div class="flex gap-4 mt-5">
+                        industry needs through practical training and digital innovation.</p>
+                    <div class="flex gap-3 mt-5">
                         <a href="#"
-                            class="w-9 h-9 rounded-xl bg-gray-800 flex items-center justify-center hover:bg-sky-500/20 hover:text-sky-400 transition-all"><i
+                            class="w-9 h-9 rounded-xl bg-slate-800 flex items-center justify-center hover:text-sky-400 transition-colors"><i
                                 class="fa-brands fa-linkedin-in text-sm"></i></a>
                         <a href="#"
-                            class="w-9 h-9 rounded-xl bg-gray-800 flex items-center justify-center hover:bg-sky-500/20 hover:text-sky-400 transition-all"><i
+                            class="w-9 h-9 rounded-xl bg-slate-800 flex items-center justify-center hover:text-sky-400 transition-colors"><i
                                 class="fa-brands fa-twitter text-sm"></i></a>
                         <a href="#"
-                            class="w-9 h-9 rounded-xl bg-gray-800 flex items-center justify-center hover:bg-emerald-500/20 hover:text-emerald-400 transition-all"><i
+                            class="w-9 h-9 rounded-xl bg-slate-800 flex items-center justify-center hover:text-green-400 transition-colors"><i
                                 class="fa-brands fa-instagram text-sm"></i></a>
                     </div>
                 </div>
                 <div>
-                    <h4 class="font-semibold text-white mb-4 text-sm uppercase tracking-wider">Company</h4>
+                    <h4 class="font-semibold text-white mb-4 text-xs uppercase tracking-widest">Pages</h4>
                     <ul class="space-y-3 text-sm">
                         <li><a href="index.html" class="hover:text-sky-400 transition-colors">Home</a></li>
                         <li><a href="about.html" class="hover:text-sky-400 transition-colors">About Us</a></li>
@@ -252,21 +236,21 @@
                     </ul>
                 </div>
                 <div>
-                    <h4 class="font-semibold text-white mb-4 text-sm uppercase tracking-wider">Contact</h4>
+                    <h4 class="font-semibold text-white mb-4 text-xs uppercase tracking-widest">Contact</h4>
                     <ul class="space-y-3 text-sm">
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-envelope text-sky-500 text-xs"></i>
-                            info@mmatechnologies.in</li>
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-phone text-emerald-500 text-xs"></i>
-                            +91 XXXXX XXXXX</li>
                         <li class="flex items-center gap-2"><i
-                                class="fa-solid fa-location-dot text-sky-500 text-xs"></i> Tamil Nadu, India</li>
+                                class="fa-solid fa-envelope text-sky-500 text-xs"></i>info@mmatechnologies.in</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-phone text-green-500 text-xs"></i>+91
+                            XXXXX XXXXX</li>
+                        <li class="flex items-center gap-2"><i
+                                class="fa-solid fa-location-dot text-sky-500 text-xs"></i>Tamil Nadu, India</li>
                     </ul>
                 </div>
             </div>
             <div
-                class="border-t border-gray-800 pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs">
+                class="border-t border-slate-800 pt-6 flex flex-col sm:flex-row justify-between items-center gap-2 text-xs text-slate-500">
                 <p>© 2025 MMA Technologies. All rights reserved.</p>
-                <p>Designed with <i class="fa-solid fa-heart text-rose-500 mx-1"></i> for digital growth.</p>
+                <p>Crafted with <i class="fa-solid fa-heart text-rose-500 mx-1"></i> for digital growth.</p>
             </div>
         </div>
     </footer>
